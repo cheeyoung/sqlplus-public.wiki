@@ -17,7 +17,7 @@ SQL> desc PTLST_INFO
 
 SQL> spool off
 ```
-### 2. Remove ...
+### 2. Save the column info.
 For example,
 ```
 $ vi desc01.out
@@ -49,10 +49,9 @@ desc01.out
 $ vi -R -c "set number" table_PTLST_INFO.sql
      1  ,       PROJ_NO VARCHAR2(24) NOT NULL
 ...
-    51  ,       SYS_GB  VARCHAR2(18)
-...
+    48  ,       SYS_GB  VARCHAR2(18)
 ```
-### 4. Add 'CREATE TABLE (' and ')'
+### 4. Add 'CREATE TABLE (', ')', and '/'
 ```
 CREATE TABLE ...
 ( ...
@@ -60,6 +59,7 @@ CREATE TABLE ...
 .
 .
 )
+/
 ```
 For example,
 ```
