@@ -29,17 +29,48 @@ $ vi desc01.out
    451   S_L_GB                                             VARCHAR2(1)
    452
    453  SQL> spool off
-:1,451w vi.out.1
+:4,451w vi.out.1
 :q
 $ ls
 desc01.out
 vi.out.1
 ```
-### 3. Run awk
+### 3. Run awk 
 ```
 awk -F' ' '{ if ($2 == "NOT" && $3 == "NULL") printf(",\t%s %s %s %s\n",$1,$4,$2,$3); else printf(",\t%s\t%s\n",$1,$2); }'
 ```
 For example,
 ```
 $ awk -F' ' '{ if ($2 == "NOT" && $3 == "NULL") printf(",\t%s %s %s %s\n",$1,$4,$2,$3); else printf(",\t%s\t%s\n",$1,$2); }' vi.out.1 > table_PTLST_INFO.sql
+$ ls -t
+table_PTLST_INFO.sql
+vi.out.1
+desc01.out
+$ vi table_PTLST_INFO.sql
+     1  ,       PROJ_NO VARCHAR2(24) NOT NULL
+...
+    51  ,       SYS_GB  VARCHAR2(18)
+...
+```
+### 4. Add 'CREATE TABLE (' and ')'
+```
+CREATE TABLE ...
+( ...
+.
+.
+.
+)
+```
+For example,
+```
+     1  DROP TABLE PTLST_INFO
+     2  /
+     3  CREATE TABLE PTLST_INFO
+     4  (       PROJ_NO VARCHAR2(24) NOT NULL
+...
+    51  ,       SYS_GB  VARCHAR2(18)
+    52  )
+    53  /
+:wq
+$ 
 ```
