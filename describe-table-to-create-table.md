@@ -46,7 +46,7 @@ $ ls -t
 table_PTLST_INFO.sql
 vi.out.1
 desc01.out
-$ vi table_PTLST_INFO.sql
+$ vi -R -c "set number" table_PTLST_INFO.sql
      1  ,       PROJ_NO VARCHAR2(24) NOT NULL
 ...
     51  ,       SYS_GB  VARCHAR2(18)
@@ -63,6 +63,7 @@ CREATE TABLE ...
 ```
 For example,
 ```
+$ vi -c "set number" table_PTLST_INFO.sql
      1  DROP TABLE PTLST_INFO
      2  /
      3  CREATE TABLE PTLST_INFO
@@ -73,4 +74,24 @@ For example,
     53  /
 :wq
 $ 
+```
+### 5. Create the table
+```
+SQL> @(SQL script)
+```
+For example,
+```
+SQL> connect (username)
+
+SQL> @table_PTLST_INFO
+DROP TABLE PTLST_INFO
+           *
+ERROR at line 1:
+ORA-00942: table or view does not exist
+
+
+
+Table created.
+
+SQL> 
 ```
