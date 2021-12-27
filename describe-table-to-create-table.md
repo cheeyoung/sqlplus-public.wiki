@@ -35,3 +35,11 @@ $ ls
 desc01.out
 vi.out.1
 ```
+### 3. Run awk
+```
+awk -F' ' '{ if ($2 == "NOT" && $3 == "NULL") printf(",\t%s %s %s %s\n",$1,$4,$2,$3); else printf(",\t%s\t%s\n",$1,$2); }'
+```
+For example,
+```
+$ awk -F' ' '{ if ($2 == "NOT" && $3 == "NULL") printf(",\t%s %s %s %s\n",$1,$4,$2,$3); else printf(",\t%s\t%s\n",$1,$2); }' vi.out.1 > table_PTLST_INFO.sql
+```
