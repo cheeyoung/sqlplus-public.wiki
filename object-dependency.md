@@ -1,4 +1,4 @@
-*  
+* dba_dependencies view  
 * [deptree table](https://github.com/cheeyoung/sqlplus-public/blob/main/query1b.sql) in rdbms/admin/utldtree.sql script
 * get_dependency procedure (in dbms_utility package) was deprecated in 12.2  
   
