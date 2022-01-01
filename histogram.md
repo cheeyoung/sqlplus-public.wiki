@@ -1,0 +1,1 @@
+[11 Histograms](https://docs.oracle.com/en/database/oracle/oracle-database/21/tgsql/histograms.html) 21c
