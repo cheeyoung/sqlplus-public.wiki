@@ -1,5 +1,10 @@
 ## Client side
 ```
+set timing on
+.
+.
+.
+set timing off
 ```
 ## Server side
 ```
