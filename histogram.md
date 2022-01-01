@@ -38,6 +38,7 @@ NONE
 11.2  
 11.3  
 11.4  
+[11.4.1 Endpoint Numbers and Values](https://docs.oracle.com/en/database/oracle/oracle-database/21/tgsql/histograms.html)
 11.5 Frequency Histogram  
 11.6 Top Frequency Histogram  
 11.7 Height Balanced Histogram  
