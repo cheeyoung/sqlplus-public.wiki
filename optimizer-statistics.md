@@ -1,5 +1,6 @@
 column group statistics (extended statistics)  
 * USER_STAT_EXTENSIONS view
+
 column statistics  
 * [histograms](https://github.com/cheeyoung/sqlplus-public/wiki/histogram)  
 ### 
