@@ -1,4 +1,4 @@
-## Client side
+## SQL*Plus (Client side)
 ```
 set timing on
 .
@@ -6,7 +6,7 @@ set timing on
 .
 set timing off
 ```
-## Server side
+## PL/SQL (Server side)
 ```
 ```
 ## References
