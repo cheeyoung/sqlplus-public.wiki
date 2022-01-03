@@ -57,3 +57,5 @@ ALLEN, BLAKE, JAMES, MARTIN, TURNER, WARD
 
 SQL> 
 ```
+Reference
+[LISTAGG](https://docs.oracle.com/en/database/oracle/oracle-database/21/sqlrf/LISTAGG.html)
