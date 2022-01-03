@@ -1,0 +1,1 @@
+[2.7 Shortened Class Names](https://docs.oracle.com/en/database/oracle/oracle-database/21/jjdev/shortened-class-names.html)
