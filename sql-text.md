@@ -1,4 +1,5 @@
 [sql_fulltext](https://github.com/cheeyoung/sqlplus-public/blob/main/query2a.sql) column in V$SQLAREA view  
+Example of Query:
 ```
 set long 10000
 
@@ -9,6 +10,7 @@ WHERE sql_id = :vc_sql_id
 /
 ```
 [sql_text](https://github.com/cheeyoung/sqlplus-public/blob/main/query5s.sql) column in V$SQLTEXT view  
+Example of Query Result:
 ```
 ...
 ----------------------------------------------------------------  
