@@ -10,4 +10,5 @@ column statistics
 ### database dictionary
 * [source code](https://github.com/cheeyoung/sqlplus-public/wiki/source-code)
 * [object dependency](https://github.com/cheeyoung/sqlplus-public/wiki/object-dependency)
+* [java objects](https://github.com/cheeyoung/sqlplus-public/blob/main/query4x.sql)
 * [unicode support](https://github.com/cheeyoung/sqlplus-public/wiki/unicode-support)
