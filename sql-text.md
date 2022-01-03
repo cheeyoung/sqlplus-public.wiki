@@ -1,4 +1,4 @@
-sql_fulltext column in V$SQLAREA view  
+[sql_fulltext](https://github.com/cheeyoung/sqlplus-public/blob/main/query2a.sql) column in V$SQLAREA view  
 ```
 set long 10000
 
