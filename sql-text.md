@@ -1,4 +1,13 @@
 sql_fulltext column in V$SQLAREA view  
+```
+set long 10000
+
+SELECT sql_id
+, sql_fulltext
+FROM v$sqlarea
+WHERE sql_id = :vc_sql_id
+/
+```
 [sql_text](https://github.com/cheeyoung/sqlplus-public/blob/main/query5s.sql) column in V$SQLTEXT view  
 ```
 ...
