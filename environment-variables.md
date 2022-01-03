@@ -1,0 +1,4 @@
+### 
+[LD_ (Runtime Linker)](https://github.com/cheeyoung/where-am-i/blob/main/ld.envar.sh)
+### References
+[Environment Variables](https://docs.oracle.com/cd/E37838_01/html/E36783/chapter1-5.html#OSLLGchapter1-9) Solaris 11.4  
