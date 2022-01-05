@@ -6,3 +6,4 @@
 10.2 / 4.0  
 ### References
 [1.2.10 Unicode Support](https://docs.oracle.com/en/database/oracle/oracle-database/21/nlspg/overview-of-globalization-support.html#GUID-574FF9BB-7FAD-40F0-8F7E-8FD90AB0F722) 21c  
+[Unicode 12.1.0](https://www.unicode.org/versions/Unicode12.1.0/) 2019 May 7  
