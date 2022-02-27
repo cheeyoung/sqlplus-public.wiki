@@ -5,7 +5,11 @@ tnsnames.ora
   (LOAD_BALANCE=on)  
   (ADDRESS_LIST=
 ```
-## Server side
+## Server side (RAC)
+database instance parameter
+```
+```
+listener.ora or endpoint_listener.ora
 ```
 ```
 ## References
