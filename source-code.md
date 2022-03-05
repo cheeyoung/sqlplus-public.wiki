@@ -1,4 +1,5 @@
 Getting the source code (from the database dictionary)
 * get_ddl function in dbms_metadata package
-* [dba_source](https://github.com/cheeyoung/sqlplus-public/blob/main/query19.sql) view
+* [dba_source](https://github.com/cheeyoung/sqlplus-public/blob/main/query19.sql) view for stored objects
 * [describe command](https://github.com/cheeyoung/sqlplus-public/wiki/describe-table-to-create-table) for tables
+* v$fixed_view_definition for v$ views
