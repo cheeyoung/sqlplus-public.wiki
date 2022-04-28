@@ -1,5 +1,5 @@
 Getting the source code (from the database dictionary)
-* get_ddl function in dbms_metadata package
+* [get_ddl function](https://github.com/cheeyoung/sqlplus-public/blob/main/query57.sql) in dbms_metadata package
 * import utility
 * [dba_source](https://github.com/cheeyoung/sqlplus-public/blob/main/query19.sql) view for stored objects
 * dba_views for views
