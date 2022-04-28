@@ -1,14 +1,18 @@
 Welcome to the sqlplus-public wiki!
 
-### optimizer statistics
-column group statistics (extended statistics)  
-* USER_STAT_EXTENSIONS view
-
-column statistics  
-* [histograms](https://github.com/cheeyoung/sqlplus-public/wiki/histogram)  
-
 ### database dictionary
 * [source code](https://github.com/cheeyoung/sqlplus-public/wiki/source-code)
 * [object dependency](https://github.com/cheeyoung/sqlplus-public/wiki/object-dependency)
 * [java objects](https://github.com/cheeyoung/sqlplus-public/blob/main/query4x.sql)
 * [unicode support](https://github.com/cheeyoung/sqlplus-public/wiki/unicode-support)
+
+### optimizer statistics
+column group statistics (extended statistics)  
+* USER_STAT_EXTENSIONS view
+
+column statistics  
+* [histograms](https://github.com/cheeyoung/sqlplus-public/wiki/histogram)
+
+### workload capture
+* SQL [plan](https://github.com/cheeyoung/sqlplus-public/blob/main/query3d.sql), [statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query58.sql), and [Bind variable(s)](https://github.com/cheeyoung/sqlplus-public/blob/main/query59.sql)
+
