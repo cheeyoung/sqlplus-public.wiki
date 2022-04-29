@@ -14,7 +14,7 @@ column statistics
 * [histograms](https://github.com/cheeyoung/sqlplus-public/wiki/histogram)
 
 ### redo
-* [From Checkpoint To Archived Redo Log](https://github.com/cheeyoung/sqlplus-public/blob/main/query0c.sql)
+* [first_change#](https://github.com/cheeyoung/sqlplus-public/blob/main/query0c.sql) in log sequences
 
 ### workload capture
 * SQL [plan](https://github.com/cheeyoung/sqlplus-public/blob/main/query3d.sql), [statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query58.sql), and [bind variable(s)](https://github.com/cheeyoung/sqlplus-public/blob/main/query59.sql)
