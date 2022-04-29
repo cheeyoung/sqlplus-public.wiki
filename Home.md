@@ -1,10 +1,12 @@
 Welcome to the sqlplus-public wiki!
 
-### database dictionary
-* [source code](https://github.com/cheeyoung/sqlplus-public/wiki/source-code)
-* [object dependency](https://github.com/cheeyoung/sqlplus-public/wiki/object-dependency)
-* [java objects](https://github.com/cheeyoung/sqlplus-public/blob/main/query4x.sql)
-* [unicode support](https://github.com/cheeyoung/sqlplus-public/wiki/unicode-support)
+### workload capture
+* SQL [plan](https://github.com/cheeyoung/sqlplus-public/blob/main/query3d.sql), [statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query58.sql), and [bind variable(s)](https://github.com/cheeyoung/sqlplus-public/blob/main/query59.sql)
+* [SGA](https://github.com/cheeyoung/sqlplus-public/blob/main/query3r.sql) and [PGA](https://github.com/cheeyoung/sqlplus-public/blob/main/query43.sql)
+
+### redo
+* [v$archived_log](https://github.com/cheeyoung/sqlplus-public/blob/main/query0c.sql) on primary database
+* [v$archive_gap, v$dataguard_stats](https://github.com/cheeyoung/sqlplus-public/blob/main/query68.sql) and [v$managed_standby](https://github.com/cheeyoung/sqlplus-public/blob/main/query5a.sql) on physical standby
 
 ### optimizer statistics
 column group statistics (extended statistics)  
@@ -13,10 +15,8 @@ column group statistics (extended statistics)
 column statistics  
 * [histograms](https://github.com/cheeyoung/sqlplus-public/wiki/histogram)
 
-### redo
-* [v$archived_log](https://github.com/cheeyoung/sqlplus-public/blob/main/query0c.sql) on primary database
-* [v$archive_gap, v$dataguard_stats](https://github.com/cheeyoung/sqlplus-public/blob/main/query68.sql) and [v$managed_standby](https://github.com/cheeyoung/sqlplus-public/blob/main/query5a.sql) on physical standby
-
-### workload capture
-* SQL [plan](https://github.com/cheeyoung/sqlplus-public/blob/main/query3d.sql), [statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query58.sql), and [bind variable(s)](https://github.com/cheeyoung/sqlplus-public/blob/main/query59.sql)
-* [SGA](https://github.com/cheeyoung/sqlplus-public/blob/main/query3r.sql) and [PGA](https://github.com/cheeyoung/sqlplus-public/blob/main/query43.sql)
+### database dictionary
+* [source code](https://github.com/cheeyoung/sqlplus-public/wiki/source-code)
+* [object dependency](https://github.com/cheeyoung/sqlplus-public/wiki/object-dependency)
+* [java objects](https://github.com/cheeyoung/sqlplus-public/blob/main/query4x.sql)
+* [unicode support](https://github.com/cheeyoung/sqlplus-public/wiki/unicode-support)
