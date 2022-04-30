@@ -25,4 +25,4 @@ column statistics
 * [unicode support](https://github.com/cheeyoung/sqlplus-public/wiki/unicode-support)
 
 ### cursor (SQL)
-* SQL text from [v$sqlarea](https://github.com/cheeyoung/sqlplus-public/edit/main/query2a.sql) or [v$sql](https://github.com/cheeyoung/sqlplus-public/edit/main/query69.sql)
+* SQL ID and text from [v$sqlarea](https://github.com/cheeyoung/sqlplus-public/edit/main/query2a.sql) or [v$sql](https://github.com/cheeyoung/sqlplus-public/edit/main/query69.sql)
