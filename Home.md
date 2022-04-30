@@ -5,7 +5,7 @@ Welcome to the sqlplus-public wiki!
 * memory components: [SGA](https://github.com/cheeyoung/sqlplus-public/blob/main/query3r.sql) and [PGA](https://github.com/cheeyoung/sqlplus-public/blob/main/query43.sql)
 
 ### undo
-* 
+* [transaction](https://github.com/cheeyoung/sqlplus-public/blob/main/query09.sql) (recovery)
 
 ### redo
 * [v$archived_log](https://github.com/cheeyoung/sqlplus-public/blob/main/query0c.sql) on primary database
