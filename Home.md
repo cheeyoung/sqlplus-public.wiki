@@ -4,6 +4,9 @@ Welcome to the sqlplus-public wiki!
 * SQL [plan](https://github.com/cheeyoung/sqlplus-public/blob/main/query3d.sql), [statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query58.sql), and [bind variable(s)](https://github.com/cheeyoung/sqlplus-public/blob/main/query59.sql)
 * memory components: [SGA](https://github.com/cheeyoung/sqlplus-public/blob/main/query3r.sql) and [PGA](https://github.com/cheeyoung/sqlplus-public/blob/main/query43.sql)
 
+### undo
+* 
+
 ### redo
 * [v$archived_log](https://github.com/cheeyoung/sqlplus-public/blob/main/query0c.sql) on primary database
 * [v$archive_gap, v$dataguard_stats](https://github.com/cheeyoung/sqlplus-public/blob/main/query68.sql) and [v$managed_standby](https://github.com/cheeyoung/sqlplus-public/blob/main/query5a.sql) on physical standby
@@ -20,3 +23,6 @@ column statistics
 * [object dependency](https://github.com/cheeyoung/sqlplus-public/wiki/object-dependency)
 * [java objects](https://github.com/cheeyoung/sqlplus-public/blob/main/query4x.sql)
 * [unicode support](https://github.com/cheeyoung/sqlplus-public/wiki/unicode-support)
+
+### cursor (SQL)
+* SQL text from [v$sqlarea](https://github.com/cheeyoung/sqlplus-public/edit/main/query2a.sql) or [v$sql](https://github.com/cheeyoung/sqlplus-public/edit/main/query68.sql)
