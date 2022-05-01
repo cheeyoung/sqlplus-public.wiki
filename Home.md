@@ -1,7 +1,7 @@
 Welcome to the sqlplus-public wiki!
 
 ### workload capture
-* SQL [plan](https://github.com/cheeyoung/sqlplus-public/blob/main/query3d.sql), [statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query58.sql), and [bind variable(s)](https://github.com/cheeyoung/sqlplus-public/blob/main/query59.sql) ([Bind capture](https://github.com/cheeyoung/sqlplus-public/wiki/bind-capture))
+* SQL [text](https://github.com/cheeyoung/sqlplus-public/edit/main/query2a.sql), (execution) [plan](https://github.com/cheeyoung/sqlplus-public/blob/main/query3d.sql), (optimizer) [statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query58.sql), and [bind variable(s)](https://github.com/cheeyoung/sqlplus-public/blob/main/query59.sql) ([Bind capture](https://github.com/cheeyoung/sqlplus-public/wiki/bind-capture))
 * memory components: [SGA](https://github.com/cheeyoung/sqlplus-public/blob/main/query3r.sql) and [PGA](https://github.com/cheeyoung/sqlplus-public/blob/main/query43.sql)
 
 ### undo
