@@ -28,7 +28,7 @@ column statistics
 * SQL ID and text from [v$sqlarea](https://github.com/cheeyoung/sqlplus-public/edit/main/query2a.sql) or [v$sql](https://github.com/cheeyoung/sqlplus-public/edit/main/query69.sql)
 
 ### component registry
-* [database feature usage statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query62.sql)
+* [database feature usage statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query0e.sql)
 
 ### ASM
 * [disks, diskgroups](https://github.com/cheeyoung/sqlplus-public/blob/main/query3y.sql), [operations and statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query3v.sql)
