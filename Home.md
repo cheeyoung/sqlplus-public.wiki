@@ -18,6 +18,9 @@ column group statistics (extended statistics)
 column statistics  
 * [histograms](https://github.com/cheeyoung/sqlplus-public/wiki/histogram)
 
+### data objects
+* [Large Objects](https://github.com/cheeyoung/sqlplus-public/wiki/Large-Objects) (LOBs)
+
 ### database dictionary
 * [source code](https://github.com/cheeyoung/sqlplus-public/wiki/source-code)
 * [object dependency](https://github.com/cheeyoung/sqlplus-public/wiki/object-dependency)
