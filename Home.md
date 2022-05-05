@@ -11,6 +11,12 @@ Welcome to the sqlplus-public wiki!
 * [v$archived_log](https://github.com/cheeyoung/sqlplus-public/blob/main/query0c.sql) on primary database
 * [v$archive_gap, v$dataguard_stats](https://github.com/cheeyoung/sqlplus-public/blob/main/query68.sql) and [v$managed_standby](https://github.com/cheeyoung/sqlplus-public/blob/main/query5a.sql) on physical standby
 
+### real application cluster (RAC)
+* gc blocks lost
+
+### parallel execution (PX)
+* [px_ and PX%](https://github.com/cheeyoung/sqlplus-public/blob/main/query54.sql)
+
 ### optimizer statistics
 column group statistics (extended statistics)  
 * USER_STAT_EXTENSIONS view
