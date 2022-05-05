@@ -20,6 +20,7 @@ column statistics
 
 ### data objects
 * [Large Objects](https://github.com/cheeyoung/sqlplus-public/wiki/Large-Objects) (LOBs)
+* [index](https://github.com/cheeyoung/sqlplus-public/blob/main/query02.sql)(es) and [constraint](https://github.com/cheeyoung/sqlplus-public/blob/main/query4i.sql)(s)
 
 ### database dictionary
 * [source code](https://github.com/cheeyoung/sqlplus-public/wiki/source-code)
