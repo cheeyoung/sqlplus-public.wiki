@@ -35,7 +35,8 @@ column statistics
 * [unicode support](https://github.com/cheeyoung/sqlplus-public/wiki/unicode-support)
 
 ### cursor (SQL)
-* SQL ID and [text](https://github.com/cheeyoung/sqlplus-public/blob/main/query5s.sql) from [v$sqlarea](https://github.com/cheeyoung/sqlplus-public/blob/main/query2a.sql) or [v$sql](https://github.com/cheeyoung/sqlplus-public/blob/main/query69.sql)
+* SQL ID and [text](https://github.com/cheeyoung/sqlplus-public/wiki/sql-text) (parent cursor)
+* (child cursors)
 
 ### component registry
 * [database feature usage statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query0e.sql)
