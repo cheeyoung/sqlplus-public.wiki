@@ -6,6 +6,7 @@ Welcome to the sqlplus-public wiki!
 
 ### undo
 * [transaction](https://github.com/cheeyoung/sqlplus-public/blob/main/query09.sql) (recovery)
+* [statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query17.sql) by 10 minutes for 4 days
 
 ### redo
 * [v$archived_log](https://github.com/cheeyoung/sqlplus-public/blob/main/query0c.sql) on primary database
