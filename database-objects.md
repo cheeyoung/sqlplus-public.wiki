@@ -1,3 +1,4 @@
+* [sequences](https://github.com/cheeyoung/sqlplus-public/blob/main/query26.sql)
 * [java objects](https://github.com/cheeyoung/sqlplus-public/blob/main/query4x.sql)
 
 ### References
