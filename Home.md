@@ -25,6 +25,8 @@ column group statistics (extended statistics)
 column statistics  
 * [histograms](https://github.com/cheeyoung/sqlplus-public/wiki/histogram)
 
+### flashback
+
 ### data objects
 * [Large Objects](https://github.com/cheeyoung/sqlplus-public/wiki/Large-Objects) (LOBs)
 * [index](https://github.com/cheeyoung/sqlplus-public/blob/main/query02.sql)(es) and [constraint](https://github.com/cheeyoung/sqlplus-public/blob/main/query4i.sql)(s)
