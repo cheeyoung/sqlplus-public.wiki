@@ -18,12 +18,7 @@ Welcome to the sqlplus-public wiki!
 ### parallel execution (PX)
 * [px_ and PX%](https://github.com/cheeyoung/sqlplus-public/blob/main/query54.sql)
 
-### optimizer statistics
-column group statistics (extended statistics)  
-* USER_STAT_EXTENSIONS view
-
-column statistics  
-* [histograms](https://github.com/cheeyoung/sqlplus-public/wiki/histogram)
+### [optimizer statistics](optimizer-statistics)
 
 ### flashback
 
