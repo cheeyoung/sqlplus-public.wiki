@@ -8,9 +8,7 @@ Welcome to the sqlplus-public wiki!
 * [transaction](https://github.com/cheeyoung/sqlplus-public/blob/main/query09.sql) (recovery)
 * [statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query17.sql) by 10 minutes for 4 days
 
-### redo
-* [v$archived_log](https://github.com/cheeyoung/sqlplus-public/blob/main/query0c.sql) on primary database
-* [v$archive_gap, v$dataguard_stats](https://github.com/cheeyoung/sqlplus-public/blob/main/query68.sql) and [v$managed_standby](https://github.com/cheeyoung/sqlplus-public/blob/main/query5a.sql) on physical standby
+### [redo and physical standby](Data-Guard-(DG))
 
 ### real application cluster (RAC)
 * gc blocks lost
