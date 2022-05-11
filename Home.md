@@ -26,11 +26,12 @@ Welcome to the sqlplus-public wiki!
 * [Large Objects](Large-Objects) (LOBs)
 * [index](https://github.com/cheeyoung/sqlplus-public/blob/main/query02.sql)(es) and [constraint](https://github.com/cheeyoung/sqlplus-public/blob/main/query4i.sql)(s)
 
-### [database objects](database-objects)
+### [database objects](database-objects) (by types)
 
 ### database dictionary
 * [source code](source-code)
 * [object dependency](object-dependency)
+* [database objects](https://github.com/cheeyoung/sqlplus-public/blob/main/query2h.sql)
 * [unicode support](unicode-support)
 
 ### cursor (SQL)
