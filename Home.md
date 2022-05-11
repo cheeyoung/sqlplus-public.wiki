@@ -1,7 +1,7 @@
 Welcome to the sqlplus-public wiki!
 
 ### workload capture
-* SQL [text](https://github.com/cheeyoung/sqlplus-public/wiki/sql-text), (execution) [plan](https://github.com/cheeyoung/sqlplus-public/blob/main/query3d.sql), (optimizer) [statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query58.sql), and [bind variable(s)](https://github.com/cheeyoung/sqlplus-public/blob/main/query59.sql) ([Bind capture](https://github.com/cheeyoung/sqlplus-public/wiki/bind-capture))
+* SQL [text](sql-text), (execution) [plan](https://github.com/cheeyoung/sqlplus-public/blob/main/query3d.sql), (optimizer) [statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query58.sql), and [bind variable(s)](https://github.com/cheeyoung/sqlplus-public/blob/main/query59.sql) ([Bind capture](bind-capture))
 * memory components: [SGA](https://github.com/cheeyoung/sqlplus-public/blob/main/query3r.sql) and [PGA](https://github.com/cheeyoung/sqlplus-public/blob/main/query43.sql)
 
 ### undo
@@ -20,21 +20,21 @@ Welcome to the sqlplus-public wiki!
 
 ### [optimizer statistics](optimizer-statistics)
 
-### flashback
+### [flashback](flashback)
 
 ### data objects
-* [Large Objects](https://github.com/cheeyoung/sqlplus-public/wiki/Large-Objects) (LOBs)
+* [Large Objects](Large-Objects) (LOBs)
 * [index](https://github.com/cheeyoung/sqlplus-public/blob/main/query02.sql)(es) and [constraint](https://github.com/cheeyoung/sqlplus-public/blob/main/query4i.sql)(s)
 
-### [database objects](https://github.com/cheeyoung/sqlplus-public/wiki/database-objects)
+### [database objects](database-objects)
 
 ### database dictionary
-* [source code](https://github.com/cheeyoung/sqlplus-public/wiki/source-code)
-* [object dependency](https://github.com/cheeyoung/sqlplus-public/wiki/object-dependency)
-* [unicode support](https://github.com/cheeyoung/sqlplus-public/wiki/unicode-support)
+* [source code](source-code)
+* [object dependency](object-dependency)
+* [unicode support](unicode-support)
 
 ### cursor (SQL)
-* SQL ID and [text](https://github.com/cheeyoung/sqlplus-public/wiki/sql-text) (parent cursor)
+* SQL ID and [text](sql-text) (parent cursor)
 * (child cursors)
 
 ### component registry
