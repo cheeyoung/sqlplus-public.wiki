@@ -25,5 +25,6 @@ Little         Solaris Operating System (x86-64)
 20 rows selected.
 ```
 ### 
+[13.1.3 Transporting Data Across Platforms](https://docs.oracle.com/en/database/oracle/oracle-database/21/admin/transporting-data.html#GUID-FE3003B9-605A-4269-B167-005AC778C870) (Oracle Database Release 21)  
 [-ian](https://www.ldoceonline.com/dictionary/ian)  
 [-ness](https://www.ldoceonline.com/dictionary/ness)  
