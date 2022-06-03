@@ -13,8 +13,7 @@ Welcome to the sqlplus-public wiki!
 ### real application cluster (RAC)
 * gc blocks lost
 
-### parallel execution (PX)
-* [px_ and PX%](https://github.com/cheeyoung/sqlplus-public/blob/main/query54.sql)
+### [parallel execution](parallel-execution) (PX)
 
 ### [optimizer statistics](optimizer-statistics)
 
