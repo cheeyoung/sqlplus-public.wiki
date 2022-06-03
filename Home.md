@@ -24,11 +24,7 @@ Welcome to the sqlplus-public wiki!
 
 ### [database objects](database-objects) (by types)
 
-### database dictionary
-* [source code](source-code)
-* [object dependency](object-dependency)
-* [database objects](https://github.com/cheeyoung/sqlplus-public/blob/main/query2h.sql)
-* [unicode support](unicode-support)
+### [database dictionary](database-dictionary)
 
 ### cursor (SQL)
 * SQL ID and [text](sql-text) (parent cursor)
