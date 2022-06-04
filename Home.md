@@ -28,7 +28,7 @@ Welcome to the sqlplus-public wiki!
 ### cursor (SQL)
 * SQL ID and [text](sql-text) (parent cursor)
 * [execution plan](execution-plan) (child cursor)
-* [object dependency](object-dependency)
+* [object dependency](object-dependency) (shared pool)
 
 ### component registry
 * [database feature usage statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query0e.sql)
