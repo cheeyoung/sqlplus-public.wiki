@@ -1,5 +1,23 @@
 ```
 ...
+  +869  SELECT COUNT(*)
+  +870  FROM
+  +871   V$SESSION SS, V$SQLAREA SA WHERE SS.SQL_ID = SA.SQL_ID AND SS.AUDSID =
+  +872    USERENV('SESSIONID')
+  +873
+  +874
+  +875  call     count       cpu    elapsed       disk      query    current        rows
+  +876  ------- ------  -------- ---------- ---------- ---------- ----------  ----------
+  +877  Parse        2      0.00       0.00          0          0          0           0
+  +878  Execute      2      0.00       0.00          0          0          0           0
+  +879  Fetch        2    415.35     415.08          0          0          0           2
+  +880  ------- ------  -------- ---------- ---------- ---------- ----------  ----------
+  +881  total        6    415.35     415.08          0          0          0           2
+  +882
+  +883  Misses in library cache during parse: 0
+  +884  Optimizer mode: FIRST_ROWS
+  +885  Parsing user id: 104     (recursive depth: 2)
+  +886  Number of plan statistics captured: 1
    887
    888  Rows (1st) Rows (avg) Rows (max)  Row Source Operation
    889  ---------- ---------- ----------  ---------------------------------------------------
