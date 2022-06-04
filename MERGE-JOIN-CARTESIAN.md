@@ -15,4 +15,9 @@
 ...
 ```
 ### 
+```
+ALTER SESSION SET "_optimizer_cartesian_enabled" = FALSE
+/
+```
+### 
 * 2032840.1
