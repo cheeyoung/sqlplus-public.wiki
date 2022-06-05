@@ -1,4 +1,11 @@
+### 
+1. 
+### 
 ```
+...
+    59  PARSING IN CURSOR #140737265263456 len=86 dep=0 uid=0 oct=1 lid=0 tim=2308837199074 hv=3596291639 ad='2392907fd8' sqlid='65w8csmb5q3jr'
+    60  CREATE TABLE DDL_TEST_201
+    61  END OF STMT
 ...
   +869  SELECT COUNT(*)
   +870  FROM
