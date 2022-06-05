@@ -1,4 +1,4 @@
-### 
+### Example of MERGE JOIN CARTESIAN
 1. 
 ### 
 ```
@@ -46,3 +46,15 @@ ALTER SESSION SET "_optimizer_cartesian_enabled" = FALSE
 ```
 ### 
 * 2032840.1
+### Other Example 
+[9.3.5.3 Cartesian Join Controls](https://docs.oracle.com/en/database/oracle/oracle-database/21/tgsql/joins.html#GUID-10F781A7-4372-4042-AACA-6F67580789E8)
+> The ORDERED hint instructs the optimizer to join tables in the order in which they appear in the FROM clause. By forcing a join between two row sources that have no direct connection, the optimizer must perform a Cartesian join. 
+ 
+> Example 9-19 ORDERED Hint  
+In the following example, the ORDERED hint instructs the optimizer to join employees and locations, but no join condition connects these two row sources:
+```
+SELECT /*+ORDERED*/ e.last_name, d.department_name, l.country_id, l.state_province
+FROM   employees e, locations l, departments d
+WHERE  e.department_id = d.department_id
+AND    d.location_id = l.location_id
+```
