@@ -4,6 +4,8 @@ Welcome to the sqlplus-public wiki!
 * SQL [text](sql-text), (execution) [plan](execution-plan), (optimizer) [statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query58.sql), and [bind variable(s)](https://github.com/cheeyoung/sqlplus-public/blob/main/query59.sql) ([Bind capture](bind-capture))
 * memory components: [SGA](https://github.com/cheeyoung/sqlplus-public/blob/main/query3r.sql) and [PGA](https://github.com/cheeyoung/sqlplus-public/blob/main/query43.sql)
 
+### workarea
+
 ### undo
 * [transaction](https://github.com/cheeyoung/sqlplus-public/blob/main/query09.sql) (recovery)
 * [statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query17.sql) by 10 minutes for 4 days
