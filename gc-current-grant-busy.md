@@ -81,3 +81,9 @@
   +270  ********************************************************************************
 ...
 ```
+### 
+[Message-Related Wait Events](https://docs.oracle.com/en/database/oracle/oracle-database/21/racad/monitoring-performance.html#GUID-00B64C38-D3B5-48F6-A29A-EB8A17C34671)
+> The message-related wait event statistics indicate that no block was received, because it was not cached in any instance. Instead, a global grant was given, enabling the requesting instance to read the block from disk, or to modify it.
+  
+[Contention-Related Wait Events](https://docs.oracle.com/en/database/oracle/oracle-database/21/racad/monitoring-performance.html#GUID-DAC12104-32AE-4D5B-83F9-BA5C1FFDB1FE)
+> The gc current block busy and gc cr block busy wait events indicate that the local instance that is making the request did not immediately receive a current or consistent read block. The term busy in these events names indicates that the sending of the block was delayed on a remote instance. For example, a block cannot be shipped immediately if Oracle Database has not yet written the redo for the block's changes to a log file.
