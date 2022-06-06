@@ -25,6 +25,9 @@ Welcome to the sqlplus-public wiki!
 
 ### [database objects](database-objects) (by types)
 
+### database instance
+* parameters
+
 ### [database dictionary](database-dictionary)
 
 ### cursor (SQL)
