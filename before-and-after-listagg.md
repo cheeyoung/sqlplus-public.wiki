@@ -57,5 +57,12 @@ ALLEN, BLAKE, JAMES, MARTIN, TURNER, WARD
 
 SQL> 
 ```
-### Reference
+### References
+[20.3.2 LISTAGG Function](https://docs.oracle.com/en/database/oracle/oracle-database/21/dwhsg/sql-analysis-reporting-data-warehouses.html#GUID-EDBADEC3-4DC5-4A3A-85EF-B64C45910B1D)
+> The LISTAGG function orders data within each group based on the ORDER BY clause and then concatenates the values of the measure column.
+  
+```
+LISTAGG ( [ALL] [DISTINCT] <measure_column> [,<delimiter>] [ON OVERFLOW TRUNCATE [truncate_literal] | ON OVERFLOW ERROR  [WITH | WITHOUT COUNT]]) 
+	WITHIN GROUP (ORDER BY <oby_expression_list>)
+```
 [LISTAGG](https://docs.oracle.com/en/database/oracle/oracle-database/21/sqlrf/LISTAGG.html) 21c
