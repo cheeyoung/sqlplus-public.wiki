@@ -21,6 +21,8 @@ Welcome to the sqlplus-public wiki!
 
 ### [flashback](flashback)
 
+### [data warehouse](data-warehouse) (DW)
+
 ### [data objects](data-objects)
 
 ### [database objects](database-objects) (by types)
