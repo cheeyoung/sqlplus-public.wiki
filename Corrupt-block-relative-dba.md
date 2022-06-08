@@ -1,6 +1,22 @@
 "Corrupt block relative dba"
-* "Bad header found during"
-### Example 1
+* "Fractured block found during "
+* "Bad header found during "
+### "Fractured block found during "
+```
+106293  Hex dump of (file 11, block 721554) in trace file c:\oracle\admin\...\udump\..._ora_7184.trc
+106294  Corrupt block relative dba: 0x02cb0292 (file 11, block 721554)
+106295  Fractured block found during media recovery
+106296  Data in bad block:
+106297   type: 6 format: 2 rdba: 0x02cb0292
+106298   last change scn: 0x08c5.8ac37500 seq: 0x1 flg: 0x06
+106299   spare1: 0x0 spare2: 0x0 spare3: 0x0
+106300   consistency value in tail: 0x45260601
+106301   check value in block header: 0x4e89
+106302   computed block checksum: 0x76de
+106303  Reread of rdba: 0x02cb0292 (file 11, block 721554) found same corrupted data
+...
+```
+### "Bad header found during "
 ```
 ...
     318 Tue Oct 09 10:59:16 2018
