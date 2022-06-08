@@ -5,10 +5,10 @@
 |4K (4096)||||
 |2K (2048)||||
   
-||file(s)<br/>per ts|blocks<br/>per file||
-|-|-:|-:|-:|
+||file(s)<br/>per ts|blocks<br/>per file|block#|
+|-|-:|-:|-|
 |bigfile|1|2<sup>32</sup>||
-|smallfile|1022|2<sup>22</sup> - 1|4,194,303|
+|smallfile|1022|2<sup>22</sup>|0, 1 to 4,194,303|
 ### Errors
 * ORA-1144: File size (%s blocks) exceeds maximum of 4194303 blocks
 ### Reference
