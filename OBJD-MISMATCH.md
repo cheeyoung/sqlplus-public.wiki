@@ -1,3 +1,12 @@
+### 
+```
+WAIT #4575312720: nam='db file scattered read' ela= 13811 file#=345 block#=2531336 blocks=128 obj#=170587 tim=10063502128060
+OBJD MISMATCH typ=6, seg.obj=605886, diskobj=678600, dsflg=100001, dsobj=605886, tid=605886, cls=1
+```
+|arg|value||
+|-|-:|-|
+|seg.obj|605886||
+|diskobj|678600|data object number from the disk|
 ```
 ...
  28636  WAIT #4575312720: nam='db file scattered read' ela= 13811 file#=345 block#=2531336 blocks=128 obj#=170587 tim=10063502128060
