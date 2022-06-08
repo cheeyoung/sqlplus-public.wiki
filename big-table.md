@@ -20,3 +20,8 @@
 > If the size of the object is larger than a specific threshold value based on the total size of the buffer cache (single instance) or the size of the buffer cache multiplied by the number of active instances in an Oracle RAC cluster, then the object is read using direct-path reads and not cached in the SGA.
   
 [8.3.2 Automatic Big Table Caching](https://docs.oracle.com/en/database/oracle/oracle-database/21/vldbg/inmemory-parallel-exec.html#GUID-A553169D-C6CD-443E-88C3-B746D5E32923)
+  
+[1.4 Automatic Big Table Caching](https://docs.oracle.com/database/121/NEWFT/chapter12102.htm#NEWFT500)
+> This big table cache provides significant performance improvements for full table scans on tables that do not fit entirely into the buffer cache.
+  
+[1 Oracle Database 12c Release 1 (12.1.0.2) New Features](https://docs.oracle.com/database/121/NEWFT/chapter12102.htm#NEWFT003)
