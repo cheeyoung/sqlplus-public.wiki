@@ -15,3 +15,5 @@
    603   Itl           Xid                  Uba         Flag  Lck        Scn/Fsc
 ...
 ```
+### 
+* bdba : Block relative DBA
