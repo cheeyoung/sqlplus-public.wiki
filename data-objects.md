@@ -1,6 +1,8 @@
 data objects
-* partitions
-* [Large Objects](Large-Objects) (LOBs)
+|SEGMENT_TYPE||
+|-|-|
+|LOBSEGMENT|[Large Objects](Large-Objects) (LOBs)|
+|TABLE||
 ### Errors
 * [OBJD MISMATCH](https://github.com/cheeyoung/sqlplus-public/wiki/OBJD-MISMATCH)
 ### DATA_OBJECT_ID
@@ -25,3 +27,5 @@ data objects
    +31
 ...
 ```
+### References
+[6.355 DBA_SEGMENTS](https://docs.oracle.com/en/database/oracle/oracle-database/21/refrn/DBA_SEGMENTS.html#GUID-7BF4F8C7-1917-4532-B048-C044E17A1754)
