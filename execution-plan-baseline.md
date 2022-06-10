@@ -1,2 +1,2 @@
-[28.1 About SQL Plan Baselines](https://docs.oracle.com/en/database/oracle/oracle-database/21/tgsql/overview-of-sql-plan-management.html#GUID-F1C45056-F998-43E5-B362-83F88DA49E58)
+[28.1 About SQL Plan Baselines](https://docs.oracle.com/en/database/oracle/oracle-database/21/tgsql/overview-of-sql-plan-management.html#GUID-8A14C53D-8C2E-41BD-8B1F-AF32B4193418)
 > SQL plan management uses a mechanism called a SQL plan baseline, which is a set of accepted plans that the optimizer is allowed to use for a SQL statement.
