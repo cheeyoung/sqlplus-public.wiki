@@ -1,3 +1,6 @@
+```
+enable_ddl_logging=true
+```
 ### 
 ```
 ...
