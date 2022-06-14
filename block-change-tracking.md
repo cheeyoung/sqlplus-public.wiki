@@ -1,0 +1,1 @@
+[query6k.sql](https://github.com/cheeyoung/sqlplus-public/blob/main/query6k.sql)
