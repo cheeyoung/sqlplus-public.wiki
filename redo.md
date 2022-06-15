@@ -1,0 +1,45 @@
+### 
+|CHANGE #|SCN|SEQ|OP|
+|-:|-:|-:|-|
+||||
+|91|0x0b8e.01ff2c71|18|11.2|
+|180|0x0b8e.01ff2c71|37|5.1|
+```
+...
+ 184016 CHANGE #91 CON_ID:0 TYP:0 CLS:1 AFN:2 DBA:0x0083aa06 OBJ:7763 SCN:0x0b8e.01ff2c71 SEQ:18 OP:11.2 ENC:0 RBL:0 FLG:0x0000
+.
+.
+.
+ 185423 CHANGE #180 CON_ID:0 TYP:0 CLS:22 AFN:3 DBA:0x00c19211 OBJ:4294967295 SCN:0x0b8e.01ff2c71 SEQ:37 OP:5.1 ENC:0 RBL:0 FLG:0x0000
+...
+```
+### OP:11.2
+```
+...
+ 184016 CHANGE #91 CON_ID:0 TYP:0 CLS:1 AFN:2 DBA:0x0083aa06 OBJ:7763 SCN:0x0b8e.01ff2c71 SEQ:18 OP:11.2 ENC:0 RBL:0 FLG:0x0000
+ 184017 KTB Redo
+ 184018 op: 0x02  ver: 0x01
+ 184019 compat bit: 4 (post-11) padding: 1
+ 184020 op: C  uba: 0x00c19211.b767.26
+ 184021 KDO Op code: IRP row dependencies Disabled
+ 184022   xtype: XA flags: 0x00000000  bdba: 0x0083aa06  hdba: 0x0080117a
+ 184023 itli: 2  ispac: 0  maxfr: 4858
+ 184024 tabn: 0 slot: 41(0x29) size/delt: 52
+ 184025 fb: --H-FL-- lb: 0x2  cc: 12
+ 184026 null:
+ 184027 01234567890123456789012345678901234567890123456789012345678901234567890123456789
+ 184028 -N----------
+ 184029 col  0: [ 4]  c3 0d 55 34
+ 184030 col  1: *NULL*
+ 184031 col  2: [ 5]  c4 03 2c 18 10
+ 184032 col  3: [ 1]  80
+ 184033 col  4: [ 3]  c2 04 59
+ 184034 col  5: [ 3]  53 4d 47
+ 184035 col  6: [ 1]  80
+ 184036 col  7: [ 1]  80
+ 184037 col  8: [ 1]  80
+ 184038 col  9: [13]  67 67 70 72 77 68 68 7a 7a 33 6d 78 76
+ 184039 col 10: [ 2]  33 30
+ 184040 col 11: [ 3]  34 2e 31
+...
+```
