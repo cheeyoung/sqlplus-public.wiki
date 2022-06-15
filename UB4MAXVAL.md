@@ -1,0 +1,3 @@
+### 
+[2.54 CONTROL_FILE_RECORD_KEEP_TIME](https://docs.oracle.com/en/database/oracle/oracle-database/21/refrn/CONTROL_FILE_RECORD_KEEP_TIME.html#GUID-58479E43-2CE8-4FFD-BD1C-CE3F8C583A75)
+> If the number of reusable records in the control file exceeds the circular reuse record limit UB4MAXVAL, then reusable records will be overwritten even if CONTROL_FILE_RECORD_KEEP_TIME has not elapsed. UB4MAXVAL is defined in the oratypes.h header file, which is found in the public directory. Its value may vary according to the operating system you are using.
