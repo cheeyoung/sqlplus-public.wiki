@@ -34,7 +34,9 @@ HEIGHT BALANCED
 NONE
 ```
 [11 Histograms](https://docs.oracle.com/en/database/oracle/oracle-database/21/tgsql/histograms.html) 21c  
-11.1  
+[11.1 Purpose of Histograms](https://docs.oracle.com/en/database/oracle/oracle-database/21/tgsql/histograms.html#GUID-8C41E2C8-5097-4D1A-97B2-4338F1B168B7)
+> By default the optimizer assumes a uniform distribution of rows across the distinct values in a column.
+  
 11.2  
 11.3  
 11.4  
