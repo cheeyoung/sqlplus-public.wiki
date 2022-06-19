@@ -1,5 +1,5 @@
 ```
-gather_fixed_objects_stats
+SQL> dbms_stats.gather_fixed_objects_stats ;
 ```
 ### 
 [13.3.5 Gathering Statistics for Fixed Objects](https://docs.oracle.com/en/database/oracle/oracle-database/21/tgsql/gathering-optimizer-statistics.html#GUID-ADC86F77-3B71-4BB7-986A-2DD283F0E212)
