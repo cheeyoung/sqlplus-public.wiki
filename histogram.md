@@ -1,3 +1,6 @@
+```
+SQL> execute dbms_stats.gather_table_stats( ownname => 'SH' , tabname => 'COUNTRIES' , method_opt => 'FOR COLUMNS COUNTRY_SUBREGION_ID' ) ;
+```
 Maximum number of 
 |buckets||
 |-:|-|
