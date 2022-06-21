@@ -24,3 +24,8 @@ ENDPOINT_NUMBER ENDPOINT_VALUE
 
 254 rows selected.  
 ```
+### 
+[11.8 Hybrid Histograms](https://docs.oracle.com/en/database/oracle/oracle-database/21/tgsql/histograms.html#GUID-59C57EDF-E763-436A-9CB2-B59A536A10F7)
+> The height-based histogram sometimes produces inaccurate estimates for values that are almost popular.  
+> For example, a value that occurs as an endpoint value of only one bucket but almost occupies two buckets is not considered popular.  
+> To solve this problem, a hybrid histogram distributes values so that no value occupies more than one bucket, and then stores the endpoint repeat count value, which is the number of times the endpoint value is repeated, for each endpoint (bucket) in the histogram. By using the repeat count, the optimizer can obtain accurate estimates for almost popular values.
