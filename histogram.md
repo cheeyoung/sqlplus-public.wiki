@@ -40,6 +40,8 @@ cardinality of nonpopular value = (num of rows in table) * density
 ```
 The optimizer calculates density using an internal algorithm based on factors such as the number of buckets and the NDV. Density is expressed as a decimal number between 0 and 1. Values close to 1 indicate that the optimizer expects many rows to be returned by a query referencing this column in its predicate list. Values close to 0 indicate that the optimizer expects few rows to be returned.
   
+[11.4.3 Bucket Compression](https://docs.oracle.com/en/database/oracle/oracle-database/21/tgsql/histograms.html#GUID-75F48CB8-BD9C-4BAC-BD55-E137945B8112)
+  
 11.5 Frequency Histogram  
 11.6 Top Frequency Histogram  
 11.7 Height Balanced Histogram  
