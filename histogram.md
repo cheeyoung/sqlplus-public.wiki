@@ -1,11 +1,10 @@
 ```
 SQL> execute dbms_stats.gather_table_stats( ownname => 'SH' , tabname => 'COUNTRIES' , method_opt => 'FOR COLUMNS COUNTRY_SUBREGION_ID' ) ;
 ```
-Maximum number of 
-|buckets||
-|-:|-|
-|2048|12.1|
-|254|11.2|
+|default|||
+|-:|-:|-|
+|254|2048|12.1|
+|75 ?|254|11.2|
 ### References
 [4.105 ALL_TAB_COL_STATISTICS](https://docs.oracle.com/en/database/oracle/oracle-database/21/refrn/ALL_TAB_COL_STATISTICS.html)  
 [4.110 ALL_TAB_HISTOGRAMS](https://docs.oracle.com/en/database/oracle/oracle-database/21/refrn/ALL_TAB_HISTOGRAMS.html) 21c
