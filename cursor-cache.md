@@ -1,0 +1,3 @@
+### session cursor cache
+[2.325 SESSION_CACHED_CURSORS](https://docs.oracle.com/en/database/oracle/oracle-database/21/refrn/SESSION_CACHED_CURSORS.html#GUID-E4FC0260-3C8A-4379-8143-6A4E6EE27A2F)
+> Repeated parse calls of the same SQL (including recursive SQL) or PL/SQL statement cause the session cursor for that statement to be moved into the session cursor cache. Oracle uses a least recently used algorithm to remove entries in the session cursor cache to make room for new entries when needed.
