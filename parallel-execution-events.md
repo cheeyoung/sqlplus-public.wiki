@@ -11,9 +11,9 @@
   
 |Parameter|Description|
 |-|-|
-|<i>reason</i?|The reason for dequeuing|
-|<i>sleeptime</i?|The amount of time that the session slept|
-|<i>loop</i?|The total number of times that the session has slept|
+|<i>reason</i>|The reason for dequeuing|
+|<i>sleeptime</i>|The amount of time that the session slept|
+|<i>loop</i>|The total number of times that the session has slept|
   
 [C.3.116 PX qref latch](https://docs.oracle.com/en/database/oracle/oracle-database/21/refrn/descriptions-of-wait-events.html#GUID-AD00B543-E5A9-428E-9290-32BE74B6B8DE)
   
