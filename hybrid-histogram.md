@@ -1,4 +1,4 @@
-An Example of [query](https://github.com/cheeyoung/sqlplus-public/blob/main/query3l.sql) Hybrid Histogram
+An Example of [query](https://github.com/cheeyoung/sqlplus-public/blob/main/query3L.sql) Hybrid Histogram
 ```
 ...  
 NUM_DISTINCT NUM_BUCKETS HISTOGRAM  
