@@ -1,3 +1,14 @@
+### X$BH
+|||
+|-|-|
+|indx||
+|ts#||
+|file#||
+|dbarfil||
+|dbablk||
+|obj||
+|tch||
+### 
 ```
 ...
     42
@@ -30,3 +41,6 @@
     69    seq: 30216 hist: 67 143:0 85 16 352 197 48 121 67 143:0 85 16 352 197 48
 ...
 ```
+### 
+[8.115 V$CACHE](https://docs.oracle.com/en/database/oracle/oracle-database/21/refrn/V-CACHE.html#GUID-B69CEB84-281E-4721-B1A2-AEC9E4231CCA)
+> V$CACHE displays information from the block header of each block in the SGA of the current instance as related to particular database objects. This is an Oracle Real Application Clusters view.
