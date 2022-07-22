@@ -22,6 +22,7 @@ tightly coupled transaction with 1 branch
 |-|-|
 |LOCAL_TRAN_ID||
 |GLOBAL_TRAN_ID|Global database identifier in the format global_db_name.db_hex_id.local_tran_id, where db_hex_id is an eight-character hexadecimal value used to uniquely identify the database. This common transaction ID is the same on every node for a distributed transaction.|
+|STATE|STATE can have the following values:|
 > Note: When the LOCAL_TRAN_ID and the GLOBAL_TRAN_ID for a connection are the same, the node is the global coordinator of the transaction.
   
 [5.2 DBA_2PC_PENDING](https://docs.oracle.com/en/database/oracle/oracle-database/21/refrn/DBA_2PC_PENDING.html#GUID-938CDDB7-8AA2-4810-BD17-D05BD3DC9936)
