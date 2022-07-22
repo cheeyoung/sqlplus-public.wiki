@@ -1,4 +1,4 @@
-### Example
+### Example of (te.gtrid)
 "....f9dfa43b.786.6.193159" from the Global Transaction Id in the entry at 0xc0000006f1949fc0  
 tightly coupled transaction with 1 branch
 ```
