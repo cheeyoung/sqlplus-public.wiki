@@ -28,6 +28,7 @@ Welcome to the sqlplus-public wiki!
 ### [database objects](database-objects) (by types)
 
 ### database instance
+* [statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query4c.sql)
 * parameters
 
 ### [database dictionary](database-dictionary)
