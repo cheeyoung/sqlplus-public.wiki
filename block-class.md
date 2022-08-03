@@ -1,5 +1,12 @@
 |Class|Description|
 |-:|-|
+|0||
+|1||
+|2||
+|12|bitmap index block|
+  
+|Class|Description|
+|-:|-|
 |1|DATA|
 |2|SORT|
 |3||
