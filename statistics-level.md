@@ -1,3 +1,7 @@
+|STATISTICS_LEVEL|BASIC|TYPICAL|ALL|
+|-|:-:|:-:|:-:|
+|DB_CACHE_ADVICE|OFF|ON|ON|
+  
 ### 
 [2.352 STATISTICS_LEVEL](https://docs.oracle.com/en/database/oracle/oracle-database/21/refrn/STATISTICS_LEVEL.html#GUID-16B23F95-8644-407A-A6C8-E85CADFA61FF)
 |Property|Description|
