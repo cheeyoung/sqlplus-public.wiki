@@ -3,6 +3,7 @@
 |0||
 |1||
 |2||
+|8|1st level bmb|
 |12|bitmap index block|
   
 |Class|Description|
