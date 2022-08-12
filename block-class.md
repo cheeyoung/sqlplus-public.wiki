@@ -3,7 +3,12 @@
 |0||
 |1||
 |2||
+|4|segment header|
+|7|extent map|
 |8|1st level bmb|
+|9|2nd level bmb|
+|10|3rd level bmb|
+|11|bitmap block|
 |12|bitmap index block|
   
 |Class|Description|
