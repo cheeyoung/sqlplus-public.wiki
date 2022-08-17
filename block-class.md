@@ -1,9 +1,12 @@
 |Class|Description|
 |-:|-|
 |0||
-|1||
-|2||
+|1|data block|
+|2|sort block|
+|3|undo block|
 |4|segment header|
+|5|undo segment header|
+|6||
 |7|extent map|
 |8|1st level bmb|
 |9|2nd level bmb|
