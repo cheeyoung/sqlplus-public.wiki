@@ -1,3 +1,4 @@
+16 block classes
 |Class|Description|
 |-:|-|
 |0||
@@ -13,6 +14,10 @@
 |10|3rd level bmb|
 |11|bitmap block|
 |12|bitmap index block|
+|13||
+|14||
+|15||
+ 
   
 |Class|Description|
 |-:|-|
