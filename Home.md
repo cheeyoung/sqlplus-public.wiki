@@ -38,6 +38,8 @@ Welcome to the sqlplus-public wiki!
 * [execution plan](execution-plan) (child cursor)
 * [object dependency](object-dependency) (shared pool)
 
+### parser (SQL)
+
 ### component registry
 * [database feature usage statistics](https://github.com/cheeyoung/sqlplus-public/blob/main/query0e.sql)
 
