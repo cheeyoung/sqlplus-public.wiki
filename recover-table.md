@@ -1,4 +1,7 @@
-|||
+<b><i>recoverObject</i></b>
+  
+This subclause specifies which files to recover. Refer to [recoverObject::=](https://docs.oracle.com/en/database/oracle/oracle-database/21/rcmrf/RECOVER.html#GUID-CA98040F-9865-4F4F-BAF2-91C518612E95__CHDECJGE) for the syntax diagram.
+|<b>Syntax Element</b>|<b>Description</b>|
 |-|-|
 |TABLE schema.table[:partition]|Specifies the tables or table partitions that must be recovered. The target database must be in read-write mode.
 
