@@ -1,3 +1,9 @@
+### References
+[24.4 Partition Pruning](https://docs.oracle.com/cd/E17952_01/mysql-8.0-en/partitioning-pruning.html) (MySQL 8.0 Reference Manual)
+> The optimizer can perform pruning whenever a WHERE condition can be reduced to either one of the following two cases:
+> * partition_column = constant
+> * partition_column IN (constant1, constant2, ..., constantN)
+  
 [5.11.4. Partition Pruning](https://www.postgresql.org/docs/15/ddl-partitioning.html#DDL-PARTITION-PRUNING) (PostgreSQL 15)
 > Partition pruning can be performed not only during the planning of a given query, but also during its execution. This is useful as it can allow more partitions to be pruned when clauses contain expressions whose values are not known at query planning time, for example, parameters defined in a PREPARE statement, using a value obtained from a subquery, or using a parameterized value on the inner side of a nested loop join. Partition pruning during execution can be performed at any of the following times:  
 > * During initialization of the query plan. ...
