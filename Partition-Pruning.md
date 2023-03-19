@@ -1,3 +1,8 @@
+||MySQL|PG|Oracle|
+|-|:-:|:-:|:-:|
+||N|Y|Y|
+||Y|Y|Y|
+  
 ### References
 [24.4 Partition Pruning](https://docs.oracle.com/cd/E17952_01/mysql-8.0-en/partitioning-pruning.html) (MySQL 8.0 Reference Manual)
 > The optimizer can perform pruning whenever a WHERE condition can be reduced to either one of the following two cases:
